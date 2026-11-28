@@ -1,0 +1,7 @@
+.venv/
+portfolio/
+.env
+*.sqlite3
+__pycache__/
+*.py[cod]
+staticfiles/
