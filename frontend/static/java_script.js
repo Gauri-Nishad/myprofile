@@ -54,27 +54,42 @@ function showMessage(elementId, message) {
             showMessage('messageMessage', 'Please write a message');
             return false;
         }
+    var form = this;
+
     $.ajax({
         type: 'POST',
         url: this.action,
         data: $(this).serialize(),
        
         success: function(response) {
-            console.log(response)
-            if (response.n == 0) {
-                $('#msg1').html(response.msg)
+            if (response.n === 1) {
+                Swal.fire({
+                    icon: 'success',
+                    title: 'Message sent!',
+                    text: response.msg,
+                    confirmButtonText: 'Great'
+                });
+                form.reset();
+            } else if (response.n === 0) {
+                $('#msg1').text(response.msg);
                 setTimeout(function() {
                   document.getElementById("msg").innerText = "";
-              }, 3000); 
+                }, 3000);
             } else {
-                $('#msg2').html(response.msg)
-                setTimeout(function() {
-                  document.getElementById("msg2").innerText = "";
-              }, 3000); 
+                Swal.fire({
+                    icon: 'error',
+                    title: 'Unable to send message',
+                    text: 'Please try again in a moment.'
+                });
             }
         },
         error: function(error) {
             console.error("Error submitting form:", error);
+            Swal.fire({
+                icon: 'error',
+                title: 'Message not sent',
+                text: 'Please try again in a moment.'
+            });
         }
     });
 

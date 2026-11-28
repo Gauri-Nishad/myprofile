@@ -1,301 +1,205 @@
 {% extends "base.html" %}
+{% load static %}
 
+{% block title %}Gauri Nishad | Full-Stack Python Developer{% endblock %}
 
 {% block contain %}
-<div class="container">
-    <section>
-      <div class="home-section">
-  
-  
-        <div class="col-6">
-          <div class="myavtaar">
-          <img class="myimage" src="/static/image/hii-image.jpg">
+  <section class="hero-section" id="home">
+    <div class="page-shell hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="availability-dot"></span> Full-Stack Python Developer</p>
+        <h1>Building thoughtful<br><span>web experiences.</span></h1>
+        <p class="hero-intro">Hi, I'm Gauri Nishad. I build full-stack web and ERP applications with Python, FastAPI, React, and Django.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#contact">Let's connect <span aria-hidden="true">&rarr;</span></a>
+          <a class="button button-quiet" href="https://drive.google.com/file/d/1AyhEjAMiicb7MFP4-urGdmnb_xWuuEv_/view?usp=drivesdk" target="_blank" rel="noopener noreferrer">View résumé <span aria-hidden="true">&nearr;</span></a>
+        </div>
+        <div class="hero-facts" aria-label="Career highlights">
+          <div><strong>1.5+ years</strong><span>Full-stack development</span></div>
+          <div><strong>FastAPI &amp; Django</strong><span>Backend services and APIs</span></div>
+          <div><strong>React &amp; TypeScript</strong><span>Frontend development</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-glow"></div>
+        <div class="portrait-frame">
+          <img src="{% static 'image/hii-image.jpg' %}" alt="Portrait of Gauri Nishad">
+          <div class="portrait-caption">
+            <span class="caption-mark" aria-hidden="true">&lt;/&gt;</span>
+            <span><strong>Curious by nature</strong><small>Always learning, always building</small></span>
           </div>
         </div>
-      <div class="col-6">
-        <div class="text-div">
-        <p class="text-font">Hii,there</p>
-          <p class="text-font">I'm Gauri Nishad</p>
-            <p class="developer"><strong>A Web Devloper</strong></p>
-            <p>Seasoned Web Developer specializing in creating innovative, high-performance web applications that enhance user engagement and optimize business outcomes.</p>
-  
-  
-            <a class="resume" href="https://drive.google.com/file/d/1AyhEjAMiicb7MFP4-urGdmnb_xWuuEv_/view?usp=drivesdk" target="_blank">Download Resume <i class="fas fa-external-link-alt"></i></a>
-        </div>
+        <span class="floating-note">Python &middot; Django &middot; APIs</span>
       </div>
-      
-  
-      </div>
-    </section>
-    <hr>
-      <h3 class="about-heading">About Me</h3>
-      <hr>
-  
-    <section id="about">
-      
-      <div class="about-section" style="display:flex;">
-        
-          <div class="col-6">
-            <div class="text-div">
-            I am a BSc-IT graduate with 6 months of experience as a Python developer. I am proficient in SQL and skilled in web technologies including Django and Flask. I am passionate about creating efficient software solutions and am committed to continuous learning and growth in the field of software development.
-            </div>
-            </div>
-  
-            <div class="col-6">
-              <div class="myavtaar">
-              <img class="myimage2" src="/static/image/avatar.jpg">
-              </div>
-            </div>
-      </div>
-      
-    </section>
-  
-  
-    <hr>
-    <h3 class="about-heading">Skills</h3>
-    <hr>
-    <section id="skills">
-     
-      <div class="skills-section" style="display:flex;">
-        
-        <div class="col-6">
-          <div class="single-skill-content">
-            <div class="barWrapper">
-              <span class="progressText"><i class="fab fa-html5 icon-of-skills"></i> html</span>
-              <div class="single-progress-txt">
-                <div class="progress">
-                  <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="10" aria-valuemax="100" style="width: 90%;"></div>
-                </div>
-                <h3 class="progress-percentage">90%</h3>
-              </div>
-            </div>
-            <div class="barWrapper">
-              <span class="progressText"><i class="fab fa-css3-alt icon-of-skills"></i>css</span>
-              <div class="single-progress-txt">
-                <div class="progress">
-                  <div class="progress-bar" role="progressbar" aria-valuenow="85" aria-valuemin="10" aria-valuemax="100" style="width: 85%;"></div>
-                </div>
-                <h3 class="progress-percentage">85%</h3>
-              </div>
-            </div>
-            <div class="barWrapper">
-              <span class="progressText"><i class="fab fa-js-square icon-of-skills"></i>javascript</span>
-              <div class="single-progress-txt">
-                <div class="progress">
-                  <div class="progress-bar" role="progressbar" aria-valuenow="97" aria-valuemin="10" aria-valuemax="100" style="width: 97%;"></div>
-                </div>
-                <h3 class="progress-percentage">97%</h3>
-              </div>
-            </div>
-            <div class="barWrapper">
-              <span class="progressText"><i class="fas fa-code icon-of-skills"></i>jquery,ajax</span>
-              <div class="single-progress-txt">
-                <div class="progress">
-                  <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="10" aria-valuemax="100" style="width: 90%;"></div>
-                </div>
-                <h3 class="progress-percentage">90%</h3>
-              </div>
-            </div>
-          </div>
-        </div>
-        
-        <div class="col-6">
-          <div class="single-skill-content">
-            <div class="barWrapper">
-              <span class="progressText"><i class="fab fa-python icon-of-skills"></i>python</span>
-              <div class="single-progress-txt">
-                <div class="progress">
-                  <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="10" aria-valuemax="100" style="width: 90%;"></div>
-                </div>
-                <h3 class="progress-percentage">90%</h3>
-              </div>
-            </div>
-            <div class="barWrapper">
-              <span class="progressText"><i class="fas fa-server icon-of-skills"></i>Django</span>
-              <div class="single-progress-txt">
-                <div class="progress">
-                  <div class="progress-bar" role="progressbar" aria-valuenow="85" aria-valuemin="10" aria-valuemax="100" style="width: 85%;"></div>
-                </div>
-                <h3 class="progress-percentage">85%</h3>
-              </div>
-            </div>
-            <div class="barWrapper">
-              <span class="progressText"><i class="fas fa-flask icon-of-skills"></i>flask</span>
-              <div class="single-progress-txt">
-                <div class="progress">
-                  <div class="progress-bar" role="progressbar" aria-valuenow="97" aria-valuemin="10" aria-valuemax="100" style="width: 97%;"></div>
-                </div>
-                <h3 class="progress-percentage">97%</h3>
-              </div>
-            </div>
-            <div class="barWrapper">
-              <span class="progressText"><i class="fas fa-network-wired icon-of-skills"></i>restfulapi</span>
-              <div class="single-progress-txt">
-                <div class="progress">
-                  <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="10" aria-valuemax="100" style="width: 90%;"></div>
-                </div>
-                <h3 class="progress-percentage">90%</h3>
-              </div>
-            </div>
-          </div>
-        </div>
-        
-      </div>
-      
-    </section>
-  
-    <hr>
-      <h3 class="about-heading">work Experience</h3>
-      <hr>
-      <section id="work-experience">
-        <div class="container">
-          <div class="work-experience-section d-flex">
-  
-  
-            <div class="col-6">
-              <div class="myavtaar">
-                <img class="work-image rounded-circle" src="/static/image/workimage.avif" alt="Avatar">
-              </div>
-            </div>
-            <div class="col-6">
-              <div class="text-div">
-                <h4 style="text-decoration: underline;
-    text-underline-position: under;">Python Trainee</h4>
-                <h5><a href="https://onerooftech.com/index" class="company" title="go to company website">oneroof technologies llp</a></h5>
-                <p style="text-decoration: underline;
-    text-underline-position: under;"><strong>october 2023 - may 2023</strong></p>
-                <ul>
-                  <li>Developed a comprehensive investor dashboard project, enhancing user interface and user experience.</li>
-                  <li>Created and implemented function-based APIs in Django for efficient data handling and processing.</li>
-                  <li>Utilized AJAX and jQuery for dynamic and asynchronous web page updates, improving project responsiveness and interactivity.</li>
-                  <li>Integrated PostgreSQL for robust and scalable database connectivity, ensuring secure and efficient data storage and retrieval.</li>
-                  <li>Employed ORM queries with Django to interact seamlessly with PostgreSQL, optimizing database operations.</li>
-                </ul>
-              </div>
-            </div>
-           
-          </div>
-          <!-- Add more job experiences here as needed -->
-        </div>
-      </section>
-      
-    <hr>
-    <h3 class="about-heading">Projects</h3>
-    <hr>
-  
-    <section id="projects">
-     
-      <div class="projects-section" style="display:flex;">
-               <div class="col-6">
-              <div class="project-text-div">
-                <h3 style="text-decoration: underline;
-    text-underline-position: under; margin-bottom:5%;">Investor Dashboard</h3>
-                <p>Developed a comprehensive dashboard aimed at investors for visualizing and analyzing financial data, providing real-time insights and performance metrics. The project was built using Django, which significantly enhanced both the user interface (UI) and user experience (UX).</p>
-                <ul>
-                  <li>Created and implemented efficient function-based APIs in Django to handle data processing seamlessly.</li>
-                  <li>Leveraged AJAX and jQuery for dynamic and asynchronous updates on web pages, enhancing project responsiveness and interactivity.</li>
-                  <li>Integrated PostgreSQL for robust and scalable database connectivity, ensuring secure and efficient data storage and retrieval.</li>
-                  <li>Employed Django's ORM queries to seamlessly interact with PostgreSQL, optimizing database operations and improving overall performance.</li>
-                </ul>
-                <p><strong>Technologies Used:</strong> Django, HTML, CSS, JavaScript, jQuery, AJAX, PostgreSQL.</p>
-                <p><strong>Dashboard Development:</strong> Designed and implemented a user-friendly dashboard using Django, providing real-time data visualization and actionable insights for stakeholders.</p>
-                <a class="resume" href="{% url "projects" %}" >see more <i class="fas fa-external-link-alt"></i></a>
-              </div>
-            </div>
-            <div class="col-6">
-              <div class="myavtaar">
-              <img class="project-avtar" src="/static/image/project-image.jpg">
-              </div>
-            </div>
-      </div>
-      
-    </section>
-  
-    <hr>
-    <h3 class="about-heading">Contact</h3>
-    <hr>
-  
-    <section id="contact">
-      <div class="container">
-        <div class="contact-section" style="display: flex;">
-          
-          <div class="col-6">
-            <div class="text-div">
-              <h3 class="cotactme-heading">Contact Me</h3>
-              <p>Feel free to reach out to me. You can use the form below or contact me directly via email or phone.</p>
-    
-            
-              <form class="contact-form" action="{% url 'contact' %}" method="POST">
-                {% csrf_token %}
-              
-                <div class="mb-3">
-                  <label for="name" class="form-label">Name</label>
-                  <input type="text" class="form-control" id="name" name="name" placeholder="your name">
-                  <span  class="messages" id="nameMessage"></span> 
-                </div>
-                <div class="mb-3">
-                  <label for="email" class="form-label">Email address</label>
-                  <input type="email" class="form-control" id="email" name="email" placeholder="your email">
-                  <span  class="messages" id="emailMessage"></span> 
-                </div>
-                <div class="mb-3">
-                  <label for="phone" class="form-label">Phone</label>
-                  <input type="tel" class="form-control" id="phone" name="phone" placeholder="your phone number">
-                  <span  class="messages" id="phoneMessage"></span> 
-                </div>
-                <div class="mb-3">
-                  <label for="message" class="form-label">Message</label>
-                  <textarea class="form-control" id="message" name="message" rows="5" placeholder="write a message"></textarea>
-                  <span  class="messages" id="messageMessage"></span> 
-                </div>
-                <button type="submit"  class="btn form-submit-button">Submit</button>
-               
-              </form>
-              {% comment %} {% for msg in messages %}
-              <div id="msg" class="alert {{ msg.tags }} alert-dismissible shadow fade show message message1" role="alert">
-                 {{msg}}
-                <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
-              </div>
-             
-              {% endfor %} {% endcomment %}
+    </div>
+  </section>
 
-              <div id="msg1"></div>
-              <div id="msg2"></div>
-             
-            </div>
-          </div>
-    
-          <div class="col-6">
-            <div class="contact-info">
-              <h4 class="cotactme-heading">Contact Information</h4>
-              <ul>
-                <li><strong>Name:</strong> gauri Nishad</li>
-                <li><strong>Phone:</strong>9372488479</li>
-                <li><strong>Email:</strong>gaurinishad18@gmail.com</li>
-              </ul>
-              <div class="social-links">
-                <h4 style="text-decoration: underline;
-    text-underline-position: under;">Social Media</h4>
-             
-                <ul class="list-inline">
-                  <li class="list-inline-item"><a href="https://www.facebook.com/gauri.nishad.37625?mibextid=ZbWK" target="_blank"><i class="fab fa-facebook-f social-icon"></i></a></li>
-                  <li class="list-inline-item"><a href="https://x.com/gauriramnihal?t=8j7Or_HMbXZJIN9zjDMFPg&s=09" target="_blank"><i class="fab fa-twitter social-icon"></i></a></li>
-                  <li class="list-inline-item"><a href=" https://www.linkedin.com/in/gauri-nishad-2a0056219" target="_blank"><i class="fab fa-linkedin-in social-icon"></i></a></li>
-                  <li class="list-inline-item"><a href="https://www.instagram.com/gauriramnihal?igsh=ZGF3Y3NzdmttaHEy" target="_blank"><i class="fab fa-instagram social-icon insta"></i></a></li>
-                  
-  
-               
-                </ul>
-              </div>
-            </div>
-          </div>
-    
+  <section class="content-section page-shell" id="about">
+    <div class="section-heading">
+      <p class="section-kicker">A little about me</p>
+      <h2>Turning ideas into <span>useful software.</span></h2>
+    </div>
+    <div class="about-grid">
+      <div class="about-copy">
+        <p class="large-copy">I’m a Full-Stack Python Developer with over 1.5 years of experience building web and ERP applications.</p>
+        <p>My work spans Python backends, React interfaces, REST APIs, and relational databases. I enjoy collaborating across teams to turn requirements into dependable software.</p>
+        <a class="text-link" href="{% url 'projects' %}">Explore my projects <span aria-hidden="true">&rarr;</span></a>
+      </div>
+      <div class="about-card">
+        <img src="{% static 'image/avatar.jpg' %}" alt="Gauri Nishad">
+        <div class="about-card-caption">
+          <span class="caption-mark" aria-hidden="true">GN</span>
+          <div><strong>Gauri Nishad</strong><span>Developer &amp; lifelong learner</span></div>
         </div>
       </div>
-    </section>
-    
-  
-    
-    
-  </div>
+    </div>
+  </section>
+
+  <section class="content-section skills-section" id="skills">
+    <div class="page-shell">
+      <div class="section-heading">
+        <p class="section-kicker">What I work with</p>
+        <h2>Tools for thoughtful <span>solutions.</span></h2>
+      </div>
+      <div class="skills-grid">
+        <article class="skill-card">
+          <span class="skill-index">01</span><h3>Languages</h3>
+          <div class="tag-list skill-tags"><span>Python</span><span>TypeScript</span><span>JavaScript</span><span>HTML5</span><span>CSS3</span></div>
+        </article>
+        <article class="skill-card">
+          <span class="skill-index">02</span><h3>Backend</h3>
+          <div class="tag-list skill-tags"><span>FastAPI</span><span>Django</span><span>Flask</span><span>REST APIs</span></div>
+        </article>
+        <article class="skill-card">
+          <span class="skill-index">03</span><h3>Frontend</h3>
+          <div class="tag-list skill-tags"><span>React.js</span><span>TypeScript</span><span>jQuery</span><span>AJAX</span></div>
+        </article>
+        <article class="skill-card">
+          <span class="skill-index">04</span><h3>Databases &amp; ORMs</h3>
+          <div class="tag-list skill-tags"><span>PostgreSQL</span><span>MySQL</span><span>SQLite</span><span>SQLAlchemy</span><span>Django ORM</span></div>
+        </article>
+        <article class="skill-card">
+          <span class="skill-index">05</span><h3>AI Coding Tools</h3>
+          <div class="tag-list skill-tags"><span>GitHub Copilot</span><span>OpenCode</span></div>
+        </article>
+        <article class="skill-card">
+          <span class="skill-index">06</span><h3>Tools &amp; DevOps</h3>
+          <div class="tag-list skill-tags"><span>Git</span><span>GitHub</span><span>PythonAnywhere</span><span>VS Code</span><span>Power BI</span><span>QGIS</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="content-section page-shell" id="experience">
+    <div class="section-heading">
+      <p class="section-kicker">Where I've grown</p>
+      <h2>Experience that shaped <span>my approach.</span></h2>
+    </div>
+    <div class="experience-list">
+    <article class="experience-card">
+      <div class="experience-image">
+        <img src="{% static 'image/workimage.avif' %}" alt="Workspace representing my full-stack developer experience">
+      </div>
+      <div class="experience-content">
+        <div class="experience-topline"><span class="experience-role">Jr. Developer</span><span class="experience-date">June 2025 – Present</span></div>
+        <h3>Secure Access Tech</h3>
+        <p class="experience-location">Andheri, Mumbai</p>
+        <p>Building full-stack jewellery ERP modules with Python and FastAPI on the backend and React.js with TypeScript on the frontend.</p>
+        <ul class="experience-highlights">
+          <li>Developed REST APIs with role-based access control and token-based authentication.</li>
+          <li>Designed database schemas and optimized SQL queries across PostgreSQL and MySQL.</li>
+          <li>Integrated frontend interfaces with backend services and supported testing, deployment, and production maintenance.</li>
+          <li>Used GitHub Copilot and OpenCode to support implementation, refactoring, and unit testing.</li>
+        </ul>
+        <div class="tag-list"><span>Python</span><span>FastAPI</span><span>React.js</span><span>TypeScript</span><span>PostgreSQL</span><span>MySQL</span></div>
+      </div>
+    </article>
+    <article class="experience-card experience-card-previous">
+      <div class="experience-content">
+        <div class="experience-topline"><span class="experience-role">Python Trainee</span><span class="experience-date">October 2023 – May 2024</span></div>
+        <h3>OneRoof Technologies LLP</h3>
+        <p class="experience-location">Mumbai</p>
+        <p>Contributed to a Django analytics dashboard, building APIs and responsive interface components for interactive data visualization.</p>
+        <ul class="experience-highlights">
+          <li>Built function-based APIs and CRUD workflows with Django ORM and PostgreSQL.</li>
+          <li>Developed responsive frontend components using HTML5, CSS3, JavaScript, and jQuery.</li>
+          <li>Worked on authentication flows, email notifications, password recovery, and user feedback.</li>
+        </ul>
+        <div class="tag-list"><span>Python</span><span>Django</span><span>PostgreSQL</span><span>JavaScript</span><span>jQuery</span></div>
+      </div>
+    </article>
+    </div>
+  </section>
+
+  <section class="content-section page-shell" id="featured-project">
+    <div class="section-heading section-heading-row">
+      <div><p class="section-kicker">Selected work</p><h2>One project, <span>many possibilities.</span></h2></div>
+      <a class="text-link" href="{% url 'projects' %}">All projects <span aria-hidden="true">&rarr;</span></a>
+    </div>
+    <article class="featured-project">
+      <div class="featured-project-copy">
+        <span class="project-label">Featured project · 01</span>
+        <h3>Investor Dashboard</h3>
+        <p>A data-focused dashboard designed to help stakeholders explore financial information and get useful insights through a responsive interface.</p>
+        <div class="tag-list"><span>Django</span><span>REST API</span><span>PostgreSQL</span></div>
+        <a class="button button-primary" href="{% url 'projects' %}">View project details <span aria-hidden="true">&rarr;</span></a>
+      </div>
+      <div class="featured-project-image">
+        <img src="{% static 'image/project-image.jpg' %}" alt="Preview image for the investor dashboard project">
+      </div>
+    </article>
+  </section>
+
+  <section class="contact-section" id="contact">
+    <div class="page-shell contact-grid">
+      <div class="contact-copy">
+        <p class="section-kicker">Have a project in mind?</p>
+        <h2>Let’s make something <span>meaningful.</span></h2>
+        <p>I’d love to hear what you’re working on. Send a message and I’ll get back to you.</p>
+        <div class="contact-details">
+          <a href="mailto:gaurinishad18@gmail.com"><span class="detail-label">Email</span>gaurinishad18@gmail.com</a>
+          <a href="tel:9372488479"><span class="detail-label">Phone</span>9372488479</a>
+        </div>
+        <div class="social-links" aria-label="Social profiles">
+          <a href="https://www.facebook.com/gauri.nishad.37625?mibextid=ZbWK" target="_blank" rel="noopener noreferrer">Facebook <span aria-hidden="true">&nearr;</span></a>
+          <a href="https://x.com/gauriramnihal?t=8j7Or_HMbXZJIN9zjDMFPg&s=09" target="_blank" rel="noopener noreferrer">X <span aria-hidden="true">&nearr;</span></a>
+          <a href="https://www.linkedin.com/in/gauri-nishad-2a0056219" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">&nearr;</span></a>
+          <a href="https://www.instagram.com/gauriramnihal" target="_blank" rel="noopener noreferrer">Instagram <span aria-hidden="true">&nearr;</span></a>
+        </div>
+      </div>
+
+      <div class="contact-form-card">
+        <h3>Send a message</h3>
+        <p class="form-intro">All fields are required.</p>
+        <form class="contact-form" action="{% url 'contact' %}" method="POST">
+          {% csrf_token %}
+          <div class="form-field">
+            <label for="name">Your name</label>
+            <input type="text" class="form-control" id="name" name="name" placeholder="e.g. Alex Morgan" autocomplete="name">
+            <span class="messages" id="nameMessage"></span>
+          </div>
+          <div class="form-field">
+            <label for="email">Email address</label>
+            <input type="email" class="form-control" id="email" name="email" placeholder="you@example.com" autocomplete="email">
+            <span class="messages" id="emailMessage"></span>
+          </div>
+          <div class="form-field">
+            <label for="phone">Phone number</label>
+            <input type="tel" class="form-control" id="phone" name="phone" placeholder="10-digit phone number" autocomplete="tel">
+            <span class="messages" id="phoneMessage"></span>
+          </div>
+          <div class="form-field">
+            <label for="message">Your message</label>
+            <textarea class="form-control" id="message" name="message" rows="4" placeholder="Tell me a little about your project..."></textarea>
+            <span class="messages" id="messageMessage"></span>
+          </div>
+          <button type="submit" class="button button-primary form-submit-button">Send message <span aria-hidden="true">&rarr;</span></button>
+        </form>
+        <div class="form-feedback" id="msg" aria-live="polite">
+          <div id="msg1"></div>
+          <div id="msg2"></div>
+        </div>
+      </div>
+    </div>
+  </section>
 {% endblock contain %}

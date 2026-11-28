@@ -1,86 +1,68 @@
 {% extends "base.html" %}
 
+{% block title %}Projects | Gauri Nishad{% endblock %}
 
 {% block contain %}
+  <section class="projects-hero">
+    <div class="page-shell">
+      <p class="section-kicker">Selected work</p>
+      <h1>Projects built with <span>purpose.</span></h1>
+      <p>A collection of web applications and ideas I've explored with Python, Django, Flask, and modern frontend tools.</p>
+    </div>
+  </section>
 
+  <section class="page-shell projects-list" aria-label="Project portfolio">
+    <article class="project-card project-card-featured">
+      <div class="project-card-top"><span class="project-number">01</span><span class="project-type">Dashboard · Django</span></div>
+      <h2>Investor Dashboard</h2>
+      <p>A data-focused dashboard built to help investors explore financial information and make sense of performance metrics through a responsive interface.</p>
+      <ul>
+        <li>Built Django APIs to handle dashboard data.</li>
+        <li>Used PostgreSQL and Django ORM for data storage and retrieval.</li>
+        <li>Added dynamic page updates with JavaScript and AJAX.</li>
+      </ul>
+      <div class="tag-list"><span>Python</span><span>Django</span><span>PostgreSQL</span><span>AJAX</span></div>
+    </article>
 
-    <hr>
-    <h3 class="about-heading">Projects</h3>
-    <hr>
+    <article class="project-card">
+      <div class="project-card-top"><span class="project-number">02</span><span class="project-type">Web application · Flask</span></div>
+      <h2>Agriculture Land Rental</h2>
+      <p>A platform concept connecting farmers and gardeners with landlords listing agricultural land for rent.</p>
+      <ul>
+        <li>Created listing and discovery experiences for tenants and landlords.</li>
+        <li>Focused the platform on land intended for agricultural use.</li>
+      </ul>
+      <div class="tag-list"><span>Python</span><span>Flask</span><span>HTML</span><span>CSS</span></div>
+    </article>
 
-    <section>
-    
-      <div class="container">
-        <div class="project1">
-            <h3 style="text-decoration: underline;
-            text-underline-position: under; margin-bottom:4%;">Project 1: Agriculture Land Rental Platform</h3>
-            <p>This platform is designed for farmers and individuals interested in agriculture and gardening. It allows landlords to list suitable agricultural land for tenants to rent. The platform ensures only authorized lands are available for renting, and provides a contact system for easy communication between tenants and landlords.</p>
-            <ul>
-              <li>Developed using HTML for structuring web pages, CSS for styling, and JavaScript for dynamic content.</li>
-              <li>Utilized Python and Flask, a lightweight web framework, for rapid application development.</li>
-              <li>Implemented features for landlords to manage land listings and for tenants to search and contact landlords.</li>
-              <li>Ensured the platform supports only agricultural purposes for listed lands.</li>
-            </ul>
-            <p><strong>Technologies Used:</strong> HTML, CSS, JavaScript, Python, Flask.</p>
-        </div>
-      </div>
-    </section>
-      <!-- Project 2: E-commerce Web Application for Dairy Products -->
-       <section>
-       <div class="container">
-        <div class="project1">
-          <h3 style="text-decoration: underline;
-          text-underline-position: under; margin-bottom:4%;">Project 2: E-commerce Web Application for Dairy Products</h3>
-          <p>Developed an e-commerce web application using Django for selling various types of dairy products. The platform facilitates the online sale of dairy items, ensuring a seamless shopping experience for users.</p>
-          <ul>
-            <li>Implemented user authentication and authorization for secure access to the platform.</li>
-            <li>Integrated a product catalog with categories for milk, cheese, yogurt, and other dairy products.</li>
-            <li>Utilized Django's ORM to manage product listings, inventory, and orders efficiently.</li>
-            <li>Designed a responsive and user-friendly UI using HTML, CSS, and Bootstrap framework.</li>
-            <li>Enabled payment gateway integration to process online transactions securely.</li>
-          </ul>
-          <p><strong>Technologies Used: <strong> Django, HTML, CSS, Bootstrap, JavaScript, PostgreSQL.</p>
-        </div>
-      </div>
-    </section>
-      <!-- Project 3: Employee Management Web Application -->
-       <section>
-       <div class="container">
-        <div class="project1">
-          <h3 style="text-decoration: underline;
-          text-underline-position: under; margin-bottom:4%;">Project 3: Employee Management Web Application</h3>
-          <p>Developed a simple mini project as a web application to handle employee details with add, delete, and update options. This application helps in managing employees within organizations efficiently.</p>
-          <ul>
-            <li>Implemented CRUD operations (Create, Read, Update, Delete) for managing employee records.</li>
-            <li>Used Django framework to build the backend and manage database operations.</li>
-            <li>Designed a user-friendly interface for easy navigation and interaction.</li>
-            <li>Ensured data security and integrity by implementing authentication and authorization mechanisms.</li>
-          </ul>
-          <p><strong>Technologies Used:</strong> Django, HTML, CSS, JavaScript, PostgreSQL.</p>
-        </div>
-      </div>
+    <article class="project-card">
+      <div class="project-card-top"><span class="project-number">03</span><span class="project-type">E-commerce · Django</span></div>
+      <h2>Dairy Products Store</h2>
+      <p>An online shopping experience concept for browsing and purchasing a range of dairy products.</p>
+      <ul>
+        <li>Organized products into clear categories.</li>
+        <li>Used Django ORM for product and order data.</li>
+        <li>Designed a responsive storefront interface.</li>
+      </ul>
+      <div class="tag-list"><span>Django</span><span>PostgreSQL</span><span>Bootstrap</span></div>
+    </article>
 
-    </section>
+    <article class="project-card">
+      <div class="project-card-top"><span class="project-number">04</span><span class="project-type">CRUD application · Django</span></div>
+      <h2>Employee Management</h2>
+      <p>A simple employee records application for managing everyday information in one place.</p>
+      <ul>
+        <li>Implemented create, read, update, and delete workflows.</li>
+        <li>Kept the interface straightforward and easy to navigate.</li>
+      </ul>
+      <div class="tag-list"><span>Python</span><span>Django</span><span>SQL</span></div>
+    </article>
+  </section>
 
-      <!-- Project 4: Comprehensive Dashboard for Investors -->
-       <section>
-      <div class="container">
-        <div class="project1">
-            <h3 style="text-decoration: underline;
-            text-underline-position: under; margin-bottom:4%;">Project 4: Investor Dashboard</h3>
-                        <p>Developed a comprehensive dashboard aimed at investors for visualizing and analyzing financial data, providing real-time insights and performance metrics. The project was built using Django, which significantly enhanced both the user interface (UI) and user experience (UX).</p>
-                        <ul>
-                          <li>Created and implemented efficient function-based APIs in Django to handle data processing seamlessly.</li>
-                          <li>Leveraged AJAX and jQuery for dynamic and asynchronous updates on web pages, enhancing project responsiveness and interactivity.</li>
-                          <li>Integrated PostgreSQL for robust and scalable database connectivity, ensuring secure and efficient data storage and retrieval.</li>
-                          <li>Employed Django's ORM queries to seamlessly interact with PostgreSQL, optimizing database operations and improving overall performance.</li>
-                        </ul>
-                        <p><strong>Technologies Used:</strong> Django, HTML, CSS, JavaScript, jQuery, AJAX, PostgreSQL,restfulapi.</p>
-                        <p><strong>Dashboard Development:</strong> Designed and implemented a user-friendly dashboard using Django, providing real-time data visualization and actionable insights for stakeholders.</p>        </div>
-      </div>
-    </section>
-  
-
-
-
+  <section class="project-contact-cta">
+    <div class="page-shell project-cta-inner">
+      <div><p class="section-kicker">Let's build together</p><h2>Have an idea worth exploring?</h2></div>
+      <a class="button button-primary" href="/#contact">Get in touch <span aria-hidden="true">&rarr;</span></a>
+    </div>
+  </section>
 {% endblock contain %}
