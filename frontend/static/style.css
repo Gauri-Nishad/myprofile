@@ -741,17 +741,34 @@ textarea:focus-visible {
 }
 
 .social-links a {
+  display: inline-flex;
+  min-height: 42px;
+  align-items: center;
+  gap: 9px;
+  padding: 8px 13px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.04);
   color: #c1d0d0;
   font-size: 0.82rem;
   text-decoration: none;
+  transition: color 160ms ease, border-color 160ms ease, background 160ms ease;
 }
 
 .social-links a:hover {
+  border-color: rgba(85, 214, 179, 0.6);
+  background: rgba(85, 214, 179, 0.1);
   color: var(--accent);
 }
 
-.social-links a span {
+.social-links a i {
   color: var(--accent);
+  font-size: 1.05rem;
+  line-height: 1;
+}
+
+.social-link-label {
+  color: inherit;
 }
 
 .contact-form-card {
